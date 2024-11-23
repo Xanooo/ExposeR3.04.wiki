@@ -1,6 +1,7 @@
-# Exposé sur les modèles de conception 
-## Sujet : Observateur et Fabrique abstraite
-
+# R3.04 : Exposé sur les modèles de conception 
+### Sujet : Observateur et Fabrique abstraite
+***
+### Table des matières
 ### 1. Introduction
 ### A. Observateurs
 1. Définition
@@ -18,45 +19,50 @@
 4. Utilisation
 5. Exemple avec code
 
+***
 
 # 1. Introduction
-Un patron de conception est une solution d’implémentation permettant la réponse simplifiée à un problème posé. Il existe trois types de patrons de conception : 
+Un patron de conception est une **solution d’implémentation** permettant la réponse simplifiée à un problème posé. Il existe trois types de patrons de conception : 
 Les modèles de création
 Les modèles de structuration
 Les modèles de comportement
 
 # A. Observateur
 ## Définition
-L’Observateur est un patron de conception comportemental, c'est-à-dire qu’il définit une action à exécuter lorsqu’une tâche change d’état. Un Observateur permet à certains objet d’être notifié du changement d’état d’un autre objet.
+L’Observateur est un patron de **conception comportemental**, c'est-à-dire qu’il définit une action à exécuter lorsqu’une tâche change d’état. Un Observateur permet à certains objet d’être notifié du changement d’état d’un autre objet.
 
-Un objet Observable est un objet qui peut être observé par d’autres objets. Il contient un ensemble d’Observer. Par conséquent, lorsque cet objet Observable change d’état, les Observer sont notifiés de ce changement.
+Un objet **Observable** est un objet qui peut être observé par d’autres objets. Il contient un ensemble d’Observer. Par conséquent, lorsque cet objet Observable change d’état, les Observer sont notifiés de ce changement.
 
-Une interface Observer est une interface qui regroupe des objets qui observe des Observables et peut être informé des changements d’état de ces derniers.
+Une interface **Observer** est une interface qui regroupe des objets qui observe des Observables et peut être informé des changements d’état de ces derniers.
+
+![image](https://github.com/user-attachments/assets/009480a5-2694-43dd-8f6a-2dc89da8f71f)
+
+_Dans cet exemple, le sujet d'observation est mis à jour et les observateurs sont notifiés du changement._
 
 
 ## 2. Problème posé
-Les observateurs ont été créés pour les situations où un objet est modifié pendant l'exécution du programme. Grâce à ce patron de conception les observables notifient les observateurs lorsqu’ils subissent une modification. 
+Les observateurs ont été créés pour les situations où un objet est **modifié pendant l'exécution du programme**. Grâce à ce patron de conception les observables notifient les observateurs lorsqu’ils subissent une modification. 
 
-Exemple : Supposons qu’il existe deux objets Client et Magasin et que le client s’intéresse à un produit spécifique de la classe Magasin mais qui sera bientôt disponible. Le client n’est pas au courant de la disponibilité du produit, et devra donc faire des aller-retour jusqu’au restock du produit.
+**Exemple** : Supposons qu’il existe deux objets Client et Magasin et que le client s’intéresse à un produit spécifique de la classe Magasin mais qui sera bientôt disponible. Le client n’est pas au courant de la disponibilité du produit, et devra donc faire des aller-retour jusqu’au restock du produit.
 
 ## 3. Implémentation
-La classe observable étend la classe java.util.Observable . Cette classe contient des données à surveiller et peut indiquer un changement aux observateurs.
-La classe observatrice implémente l’interface java.util.Observer . Elle doit redéfinir la méthode update() pour détecter les changements. 
+La classe observable étend la classe **java.util.Observable**. Cette classe contient des données à surveiller et peut indiquer un changement aux observateurs.
+La classe observatrice implémente l’interface **java.util.Observer**. Elle doit redéfinir la méthode **update()** pour détecter les changements. 
 
 ## 4. Utilisation
-Observable ainsi qu’Observer possèdent de nombreuses méthodes à implémenter, en voici quelques unes : 
+Observable ainsi qu’Observer possèdent de **nombreuses méthodes à implémenter**, en voici quelques unes : 
 ### Les méthodes d’Observable : 
-addObserver(Observeur o) permet d’enregistrer un observateur qui va être notifié des changements de l’observable.
-deleteObserver (Observeur o ) permet de supprimer un observateur de la liste.
-setChanged() marque l’objet comme modifié.
-clearChanger() réinitialise l’état de changement
-notifyObservers() notifie tous les observateurs ( la méthode peut aussi notifier avec un argument)
+**addObserver(Observeur o)** permet d’enregistrer un observateur qui va être notifié des changements de l’observable.
+**deleteObserver (Observeur o)** permet de supprimer un observateur de la liste.
+**setChanged()** marque l’objet comme modifié.
+**clearChanger()** réinitialise l’état de changement
+**notifyObservers()** notifie tous les observateurs ( la méthode peut aussi notifier avec un argument)
 
 
 
 ### Les méthodes d’Observer : 
-Observer est une interface par conséquent elle doit être implémentée par une classe
-void update(Observable o, Object arg) : Cette fonction est appelée lorsque l’objet Observable est mis à jour.
+Observer est une interface par conséquent elle doit être **implémentée par une classe**.
+**void update(Observable o, Object arg)** : Cette fonction est appelée lorsque l’objet Observable est mis à jour.
 
 
 ## 5. Exemple avec code
@@ -64,12 +70,10 @@ void update(Observable o, Object arg) : Cette fonction est appelée lorsque l’
 ## 6. Limite aux Observables
 
 ## 7. Alternative aux Observables
-Depuis Java 9, la paire Observer-Observable est considérée comme dépréciée, une meilleur alternative étant les modèles d’écouteurs importées de java.beans : PropertyChangeEvent et PropertyChangeListener, plus complet, plus sécurisé et aussi car java.util.Observable n’est pas sérialisable.
+Depuis **Java 9**, la paire Observer-Observable est considérée comme dépréciée, une meilleur alternative étant les modèles d’écouteurs importées de **java.beans** : PropertyChangeEvent et PropertyChangeListener, plus complet, plus sécurisé et aussi car java.util.Observable n’est pas sérialisable.
 Ils sont implémentés de cette manière : 
-**import java.beans.PropertyChangeEvent;**
-**import java.beans.PropertyChangeListener;**
-
-
+#### **import java.beans.PropertyChangeEvent**
+#### **import java.beans.PropertyChangeListener**
 
 # Fabrique abstraite
 ## 1. Définition
@@ -101,4 +105,6 @@ class ObjetConcretExemple implements ObjetAbstraitExemple {}
 ## 4. Utilisation
 
 ## 5. Exemple avec code
+
+
 
