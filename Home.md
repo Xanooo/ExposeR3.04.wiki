@@ -20,25 +20,6 @@
   - [5. Exemple avec code](#exemple-avec-code-1)
 - [II. Sources](#ii-sources)
 
-### Table des matières
-### I. Introduction
-### A. Observateurs
-1. Définition
-2. Problème posé
-3. Implémentation
-4. Utilisation
-5. Exemple avec code
-6. Limite des Observables
-7. Alternative aux Observables
-
-### B. Fabrique abstraite
-1. Définition
-2. Problème posé
-3. Implémentation
-4. Utilisation
-5. Exemple avec code
-### II. Sources
-
 ***
 
 ## I. Introduction ==
