@@ -117,6 +117,12 @@ class ObjetConcretExemple implements ObjetAbstraitExemple {}
 
 ## 5. Exemple avec code
 
+### Schéma
+
+
+
+### Implémentation
+
 #### Interface fabrique abstraite
 
 ```java
