@@ -28,8 +28,9 @@ Les modèles de création
 Les modèles de structuration
 Les modèles de comportement
 
-=== A. Observateur ===
-## Définition
+== A. Observateur ==
+
+=== Définition ===
 L’Observateur est un patron de **conception comportemental**, c'est-à-dire qu’il définit une action à exécuter lorsqu’une tâche change d’état. Un Observateur permet à certains objet d’être notifié du changement d’état d’un autre objet.
 
 Un objet **Observable** est un objet qui peut être observé par d’autres objets. Il contient un ensemble d’Observer. Par conséquent, lorsque cet objet Observable change d’état, les Observer sont notifiés de ce changement.
@@ -41,7 +42,7 @@ Une interface **Observer** est une interface qui regroupe des objets qui observe
 _Dans cet exemple, le sujet d'observation est mis à jour et les observateurs sont notifiés du changement._
 
 
-## 2. Problème posé
+=== 2. Problème posé ===
 Les observateurs ont été créés pour les situations où un objet est **modifié pendant l'exécution du programme**. Grâce à ce patron de conception les observables notifient les observateurs lorsqu’ils subissent une modification. 
 
 **Exemple** : Supposons qu’il existe deux objets Client et Magasin et que le client s’intéresse à un produit spécifique de la classe Magasin mais qui sera bientôt disponible. Le client n’est pas au courant de la disponibilité du produit, et devra donc faire des aller-retour jusqu’au restock du produit.
@@ -86,7 +87,7 @@ Ils sont implémentés de cette manière :
 
 ***
 
-# Fabrique abstraite
+== Fabrique abstraite ==
 ## 1. Définition
 
 Fabrique abstraite est un patron de conception qui a pour but de créer différentes interfaces associé à des familles, desquels vont découler des classes appartenant à ces familles.
@@ -240,7 +241,7 @@ Ainsi, suivant le besoin d'autres solutions peuvent être pertinentes telles que
 
 ***
 
-# II. Sources
+== II. Sources ==
 
 
 
