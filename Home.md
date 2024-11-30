@@ -22,13 +22,13 @@
 
 ***
 
-== # I. Introduction ==
+== I. Introduction ==
 Un patron de conception est une **solution d’implémentation** permettant la réponse simplifiée à un problème posé. Il existe trois types de patrons de conception : 
 Les modèles de création
 Les modèles de structuration
 Les modèles de comportement
 
-=== # A. Observateur ===
+=== A. Observateur ===
 ## Définition
 L’Observateur est un patron de **conception comportemental**, c'est-à-dire qu’il définit une action à exécuter lorsqu’une tâche change d’état. Un Observateur permet à certains objet d’être notifié du changement d’état d’un autre objet.
 
