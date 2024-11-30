@@ -133,6 +133,91 @@ public interface GUIFactory {
 }
 ```
 
+#### Classe concrète 1 : fabrique concrète
+
+```java
+class OSXFactory implements GUIFactory
+{
+    public Button createButton()
+    {
+        return(new OSXButton());
+    }
+}
+```
+
+#### Classe concrète 2 : fabrique concrète
+
+```java
+class WinFactory implements GUIFactory
+{
+    public Button createButton()
+    {
+        return(new WinButton());
+    }
+}
+
+```
+
+#### Classe abstraite : produit abstrait
+
+```java
+public abstract class Button
+{
+    private String caption;
+    public abstract void paint();
+
+    public String getCaption()
+    {
+        return caption;
+    }
+
+    public void setCaption(String caption)
+    {
+        this.caption = caption;
+    }
+}
+```
+
+#### Classe concrète 1 : produit concret
+
+```java
+public class OSXButton extends Button {
+    public void paint()
+    {
+        System.out.println("I'm a OSXButton: "+ getCaption());
+    }
+}
+```
+
+#### Classe concrète 2 : produit concret
+
+```java
+class WinButton extends Button {
+    public void paint()
+    {
+        System.out.println("I'm a WinButton: "+ getCaption());
+    }
+}
+```
+
+#### Programme principal : client
+
+```java
+public class Application {
+    public static void main(String[] args)
+    {
+        GUIFactory aFactory = GUIFactory.getFactory();
+        Button aButton = aFactory.createButton();
+        aButton.setCaption("Play");
+        aButton.paint();
+    }
+    // affiche :
+    //   I'm a WinButton: Play
+    // ou :
+    //   I'm a OSXButton: Play
+}
+```
+
 ***
 
 # II. Sources
