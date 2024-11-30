@@ -33,7 +33,7 @@ Les modèles de comportement
 
 # A. Observateur
 
-## Définition
+## 1. Définition
 L’Observateur est un patron de **conception comportemental**, c'est-à-dire qu’il définit une action à exécuter lorsqu’une tâche change d’état. Un Observateur permet à certains objet d’être notifié du changement d’état d’un autre objet.
 
 Un objet **Observable** est un objet qui peut être observé par d’autres objets. Il contient un ensemble d’Observer. Par conséquent, lorsque cet objet Observable change d’état, les Observer sont notifiés de ce changement.
