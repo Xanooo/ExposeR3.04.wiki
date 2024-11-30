@@ -117,6 +117,19 @@ class ObjetConcretExemple implements ObjetAbstraitExemple {}
 
 ## 5. Exemple avec code
 
+'''java
+public interface GUIFactory {
+    public static GUIFactory getFactory()
+    {
+        int sys = 1;
+        if (sys == 0)
+            return(new WinFactory());
+        else
+            return(new OSXFactory());
+    }
+    public abstract Button createButton();
+}
+
 ***
 
 # II. Sources
