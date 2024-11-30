@@ -119,7 +119,7 @@ class ObjetConcretExemple implements ObjetAbstraitExemple {}
 
 ### Schéma
 
-![Alt text](/Diagramme.jpg "Diagramme de classe de l'implémentation d'une Fabrique abstraite")
+![Alt text](Diagramme.jpg "Diagramme de classe de l'implémentation d'une Fabrique abstraite")
 
 ### Implémentation
 
