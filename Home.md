@@ -1,9 +1,25 @@
 # R3.04 : Exposé sur les modèles de conception 
 ### Sujet : Observateur et Fabrique abstraite
 
-__TOC__
-
 ***
+## Table des matières
+- [I. Introduction](#i-introduction)
+- [A. Observateurs](#a-observateur)
+  - [1. Définition](#définition)
+  - [2. Problème posé](#problème-pos)
+  - [3. Implémentation](#implémentation)
+  - [4. Utilisation](#utilisation)
+  - [5. Exemple avec code](#exemple-avec-code)
+  - [6. Limites aux Observables](#limite-aux-observables)
+  - [7. Alternative aux Observables](#alternative-aux-observables)
+- [B. Fabrique abstraite](#b-fabrique-abstraite)
+  - [1. Définition](#définition-1)
+  - [2. Problème posé](#problème-pos-1)
+  - [3. Implémentation](#implémentation-1)
+  - [4. Utilisation](#utilisation-1)
+  - [5. Exemple avec code](#exemple-avec-code-1)
+- [II. Sources](#ii-sources)
+
 ### Table des matières
 ### I. Introduction
 ### A. Observateurs
@@ -25,15 +41,15 @@ __TOC__
 
 ***
 
-== I. Introduction ==
+## I. Introduction ==
 Un patron de conception est une **solution d’implémentation** permettant la réponse simplifiée à un problème posé. Il existe trois types de patrons de conception : 
 Les modèles de création
 Les modèles de structuration
 Les modèles de comportement
 
-== A. Observateur ==
+# A. Observateur
 
-=== Définition ===
+## Définition
 L’Observateur est un patron de **conception comportemental**, c'est-à-dire qu’il définit une action à exécuter lorsqu’une tâche change d’état. Un Observateur permet à certains objet d’être notifié du changement d’état d’un autre objet.
 
 Un objet **Observable** est un objet qui peut être observé par d’autres objets. Il contient un ensemble d’Observer. Par conséquent, lorsque cet objet Observable change d’état, les Observer sont notifiés de ce changement.
@@ -45,7 +61,7 @@ Une interface **Observer** est une interface qui regroupe des objets qui observe
 _Dans cet exemple, le sujet d'observation est mis à jour et les observateurs sont notifiés du changement._
 
 
-=== 2. Problème posé ===
+## 2. Problème posé
 Les observateurs ont été créés pour les situations où un objet est **modifié pendant l'exécution du programme**. Grâce à ce patron de conception les observables notifient les observateurs lorsqu’ils subissent une modification. 
 
 **Exemple** : Supposons qu’il existe deux objets Client et Magasin et que le client s’intéresse à un produit spécifique de la classe Magasin mais qui sera bientôt disponible. Le client n’est pas au courant de la disponibilité du produit, et devra donc faire des aller-retour jusqu’au restock du produit.
