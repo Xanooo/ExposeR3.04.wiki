@@ -6,7 +6,7 @@
 - [Introduction](#introduction)
 - [A. Observateur](#a-observateur)
   - [1. Définition](#définition)
-  - [2. Problème posé](#2-problème-pos)
+  - [2. Problème posé](#2-problème-posé)
   - [3. Implémentation](#3-implémentation)
   - [4. Utilisation](#4-utilisation)
   - [5. Exemple avec code](#5-exemple-avec-code)
