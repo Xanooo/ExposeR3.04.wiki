@@ -22,7 +22,7 @@
 
 ***
 
-## I. Introduction ==
+## I. Introduction
 Un patron de conception est une **solution d’implémentation** permettant la réponse simplifiée à un problème posé. Il existe trois types de patrons de conception : 
 Les modèles de création
 Les modèles de structuration
@@ -87,7 +87,7 @@ Ils sont implémentés de cette manière :
 
 ***
 
-== Fabrique abstraite ==
+# Fabrique abstraite
 ## 1. Définition
 
 Fabrique abstraite est un patron de conception qui a pour but de créer différentes interfaces associé à des familles, desquels vont découler des classes appartenant à ces familles.
@@ -241,7 +241,7 @@ Ainsi, suivant le besoin d'autres solutions peuvent être pertinentes telles que
 
 ***
 
-== II. Sources ==
+# II. Sources
 
 
 
