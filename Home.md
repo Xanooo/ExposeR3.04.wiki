@@ -22,7 +22,7 @@
 
 ***
 
-## I. Introduction
+## Introduction
 Un patron de conception est une **solution d’implémentation** permettant la réponse simplifiée à un problème posé. Il existe trois types de patrons de conception : 
 Les modèles de création
 Les modèles de structuration
@@ -241,7 +241,7 @@ Ainsi, suivant le besoin d'autres solutions peuvent être pertinentes telles que
 
 ***
 
-# II. Sources
+# Sources
 
 
 
