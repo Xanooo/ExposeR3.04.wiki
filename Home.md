@@ -1,5 +1,8 @@
 # R3.04 : Exposé sur les modèles de conception 
 ### Sujet : Observateur et Fabrique abstraite
+
+__NOTOC__
+
 ***
 ### Table des matières
 ### I. Introduction
