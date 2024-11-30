@@ -226,6 +226,7 @@ En effet, on peut citer :
 * l'augmentation de la complexité avec plusieurs fabriques et interfaces
 * la rigidité structurelle : l'ajout d'un type de produit exige de changer les fabriques concrètes et les fabriques abstraites ce qui impacte le code déjà existant
 * le risque de sur-architecture : pour des systèmes simples, le modèle de la fabrique abstraite peut rendre difficile la maintenance du code à cause du nombre important de classes.
+
 Si la complexité qu'apporte la fabrique abstraite ne vaut pas le coût, il vaut mieux privilégier d'autres modèles.
 
 Ainsi, suivant le besoin d'autres solutions peuvent être pertinentes telles que Builder pattern, Factory Method, ces deux modèles de création étant plus simples.
