@@ -246,5 +246,7 @@ Ainsi, suivant le besoin d'autres solutions peuvent être pertinentes telles que
 
 # Sources
 
+Fabrique abstraite
+https://refactoring.guru/fr/design-patterns/abstract-factory
 
 
