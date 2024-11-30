@@ -117,7 +117,7 @@ class ObjetConcretExemple implements ObjetAbstraitExemple {}
 
 ## 5. Exemple avec code
 
-'''java
+```java
 public interface GUIFactory {
     public static GUIFactory getFactory()
     {
