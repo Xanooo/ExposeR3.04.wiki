@@ -66,7 +66,38 @@ Observer est une interface par conséquent elle doit être **implémentée par u
 
 ## 5. Exemple avec code
 
+```java
+import java.util.Observable;
+import java.util.Observer;
 
+public class Client implements Observer {
+
+    private final String nom; // nom du client
+    private boolean notifie; // si le client veut être notifié
+
+    public Client(String nom, boolean notifie) {
+        this.nom = nom; // on met à jour le nom
+        this.notifie = notifie; // on met à jour la notification
+    }
+
+    public String getNom() {
+        return this.nom; // on retourne le nom
+    }
+
+    public boolean isNotifie() {
+        return notifie; // on retourne si le client veut être notifié
+    }
+
+    public void setNotifie(boolean notifie) {
+        this.notifie = notifie; // on met à jour la notification
+    }
+
+    @Override
+    public void update(Observable o, Object arg) {
+        System.out.println(getNom() + " a été notifié(e) par le magasin."); // on affiche un message
+    }
+}
+```
 
 ## 6. Limites et alternatives aux Observables
 
