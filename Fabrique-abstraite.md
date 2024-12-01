@@ -44,9 +44,9 @@ Les modèles des objets créés par les fabriques sont aussi des interfaces, ils
 *interface ObjetAbstraitExemple {}*
 
 Par la suite, chaque fabrique concrète sera une classe implémentant l'interface FabriqueAbstraiteExemple, et les objets que ces fabriques concrètes créent implémenteront l'interface ObjetAbstraitExemple, comme suit :
-*class FabriqueConcreteExemple implements FabriqueAbstraiteExemple {}
+*class FabriqueConcreteExemple implements FabriqueAbstraiteExemple {}*
 
-class ObjetConcretExemple implements ObjetAbstraitExemple {}*
+*class ObjetConcretExemple implements ObjetAbstraitExemple {}*
 
 
 
