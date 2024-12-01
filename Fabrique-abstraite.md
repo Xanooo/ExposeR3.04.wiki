@@ -31,8 +31,6 @@ Fabrique abstraite est un patron de conception qui a pour but de créer différe
 Et où nous avons des "fabriques" découlant également d'une interface avec laquelle on définit la création des objets associés à une famille.
 On a donc plusieurs objets et plusieurs familles abstraites, avec des familles concrètes qui vont créer des objets concrets, tous les deux découlant de leurs versions abstraites.
 
-https://refactoring.guru/fr/design-patterns/abstract-factory
-
 
 ## 2. Problème posé
 
