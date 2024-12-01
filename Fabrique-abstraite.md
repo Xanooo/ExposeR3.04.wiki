@@ -17,10 +17,10 @@
 ***
 
 ## Introduction
-Un patron de conception est une **solution d’implémentation** permettant la réponse simplifiée à un problème posé. Il existe trois types de patrons de conception : 
-Les modèles de création
-Les modèles de structuration
-Les modèles de comportement
+Un patron de conception est une **solution d’implémentation** permettant la réponse simplifiée à un problème posé. Il existe trois types de patrons de conception :  
+* Les modèles de création
+* Les modèles de structuration
+* Les modèles de comportement
 
 # Fabrique abstraite
 ## 1. Définition
