@@ -131,6 +131,28 @@ public class Magasin extends Observable {
 }
 ```
 
+```java
+public class Main {
+    public static void main(String[] args) {
+        Client1 alexandra = new Client("Alexandra", true); // on crée un client
+        Client1 baptiste = new Client("Baptiste", true); // on crée un autre client
+        Magasin1 magasin = new Magasin(new Client[] { alexandra, baptiste }); // on crée un magasin avec les clients
+        magasin.notifierClients(); // on notifie les clients
+        alexandra.setNotifie(false); // on met à jour la notification du premier client
+        magasin.setClients(new Client[]{ alexandra, baptiste }); // on met à jour la liste des clients
+        magasin.notifierClients(); // on notifie les clients
+    }
+}
+```
+
+```
+Le magasin a reçu un nouveau téléphone.
+Baptiste a été notifié(e) par le magasin.
+Alexandra a été notifié(e) par le magasin.
+Le magasin a reçu un nouveau téléphone.
+Baptiste a été notifié(e) par le magasin.
+```
+
 ## 6. Limites et alternatives aux Observables
 
 Depuis **Java 9**, la paire Observer-Observable est considérée comme dépréciée, une meilleur alternative étant les modèles d’écouteurs importées de **java.beans** : PropertyChangeEvent et PropertyChangeListener, plus complet, plus sécurisé et aussi car java.util.Observable n’est pas sérialisable.
