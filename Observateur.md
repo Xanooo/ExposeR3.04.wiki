@@ -10,8 +10,7 @@
   - [3. Implémentation](#3-implémentation)
   - [4. Utilisation](#4-utilisation)
   - [5. Exemple avec code](#5-exemple-avec-code)
-  - [6. Limite aux Observables](#6-limite-aux-observables)
-  - [7. Alternative aux Observables](#7-alternative-aux-observables)
+  - [6. Limites et alternatives aux Observables](#6-limites-et-alternatives-aux-observables)
 - [Sources](#sources)
 
 ***
@@ -69,9 +68,8 @@ Observer est une interface par conséquent elle doit être **implémentée par u
 
 
 
-## 6. Limite aux Observables
+## 6. Limites et alternatives aux Observables
 
-## 7. Alternative aux Observables
 Depuis **Java 9**, la paire Observer-Observable est considérée comme dépréciée, une meilleur alternative étant les modèles d’écouteurs importées de **java.beans** : PropertyChangeEvent et PropertyChangeListener, plus complet, plus sécurisé et aussi car java.util.Observable n’est pas sérialisable.
 Ils sont implémentés de cette manière : 
 
