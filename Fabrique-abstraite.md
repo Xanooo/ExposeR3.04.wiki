@@ -12,7 +12,7 @@
   - [5. Exemple avec code](#5-exemple-avec-code)
     - [Schéma](#schéma)
     - [Implémentation](#implémentation)
-  - [6. Limites alternatives](#6-limites-alternatives)
+  - [6. Limites et alternatives](#6-limites-et-alternatives)
 - [Sources](#sources)
 
 ***
