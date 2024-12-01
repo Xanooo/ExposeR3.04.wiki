@@ -99,6 +99,38 @@ public class Client implements Observer {
 }
 ```
 
+```java
+import java.util.Observable;
+
+public class Magasin extends Observable {
+
+    private Client[] clients; // liste des clients
+
+    public Magasin(Client[] clients) {
+        setClients(clients); // on met à jour la liste des clients
+    }
+
+    public Client[] getClients() {
+        return clients; // on retourne la liste des clients
+    }
+
+    public void setClients(Client[] clients) {
+        deleteObservers(); // on retire tous les observateurs
+        this.clients = clients; // on met à jour la liste des clients
+        for (Client client : clients) { // pour chaque client
+            if (client.isNotifie()) // si le client veut être notifié
+                addObserver(client); // on l'ajoute à la liste des observateurs
+        }
+    }
+
+    public void notifierClients() {
+        System.out.println("Le magasin a reçu un nouveau téléphone."); // on affiche un message
+        setChanged(); // on indique que l'état a changé
+        notifyObservers(); // on notifie tous les observateurs
+    }
+}
+```
+
 ## 6. Limites et alternatives aux Observables
 
 Depuis **Java 9**, la paire Observer-Observable est considérée comme dépréciée, une meilleur alternative étant les modèles d’écouteurs importées de **java.beans** : PropertyChangeEvent et PropertyChangeListener, plus complet, plus sécurisé et aussi car java.util.Observable n’est pas sérialisable.
