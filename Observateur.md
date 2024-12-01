@@ -4,7 +4,7 @@
 ***
 ## Table des matières
 - [Introduction](#introduction)
-- [A. Observateur](#a-observateur)
+- [Observateur](#observateur)
   - [1. Définition](#1-définition)
   - [2. Problème posé](#2-problème-posé)
   - [3. Implémentation](#3-implémentation)
