@@ -176,3 +176,8 @@ Il existe aussi une autre alternative
 ***
 
 # Sources
+https://docs.oracle.com/javase/8/docs/api/java/util/Observable.html
+https://refactoring.guru/fr/design-patterns/observer/java/example
+https://www.baeldung.com/java-observer-pattern
+https://stackoverflow.com/questions/13744450/when-should-we-use-observer-and-observable
+https://www.geeksforgeeks.org/java-util-observable-class-java/
