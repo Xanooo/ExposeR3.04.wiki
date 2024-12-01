@@ -173,8 +173,6 @@ Ainsi, suivant le besoin d'autres solutions peuvent être pertinentes telles que
 
 # Sources
 
-Fabrique abstraite
-
 https://refactoring.guru/fr/design-patterns/abstract-factory
 
 https://fr.wikibooks.org/wiki/Patrons_de_conception/Fabrique_abstraite
