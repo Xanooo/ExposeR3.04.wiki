@@ -8,11 +8,10 @@
   - [1. Définition](#1-définition)
   - [2. Problème posé](#2-problème-posé)
   - [3. Implémentation](#3-implémentation)
-  - [4. Utilisation](#4-utilisation)
-  - [5. Exemple avec code](#5-exemple-avec-code)
+  - [4. Exemple avec code](#5-exemple-avec-code)
     - [Schéma](#schéma)
     - [Implémentation](#implémentation)
-  - [6. Limites et alternatives](#6-limites-et-alternatives)
+  - [5. Limites et alternatives](#6-limites-et-alternatives)
 - [Sources](#sources)
 
 ***
@@ -66,10 +65,7 @@ Par la suite, chaque fabrique concrète sera une classe implémentant l'interfac
 ```class ObjetConcretExemple implements ObjetAbstraitExemple {}```
 
 
-
-## 4. Utilisation
-
-## 5. Exemple avec code
+## 4. Exemple avec code
 
 ### Schéma
 
@@ -178,7 +174,7 @@ public class Application {
 }
 ```
 
-## 6. Limites et alternatives
+## 5. Limites et alternatives
 
 Bien que ce modèle soit utile pour des systèmes avec des familles de produits interdépendants, plusieurs points négatifs peuvent émerger suivant l'utilisation.
 
