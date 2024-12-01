@@ -26,14 +26,27 @@ Les modèles de comportement
 # Fabrique abstraite
 ## 1. Définition
 
-Fabrique abstraite est un patron de conception qui a pour but de créer différentes interfaces associé à des familles, desquels vont découler des classes appartenant à ces familles.
-Et où nous avons des "fabriques" découlant d'une interface où l'ont défini la création des objets associés à sa famille.
+Fabrique abstraite est un patron de conception qui a pour but de créer différentes interfaces de définition, une pour chaque objet, desquels vont découler des classes appartenant à des familles particulières d'objets.
+Et où nous avons des "fabriques" découlant également d'une interface avec laquelle on définit la création des objets associés à une famille.
+On a donc plusieurs objets et plusieurs familles abstraites, avec des familles concrètes qui vont créer des objets concrets, tous les deux découlant de leurs versions abstraites.
 
-Fabrique abstraite est un patron de conception qui permet de créer des familles d'objets apparentés sans préciser leur classe concrète.
 https://refactoring.guru/fr/design-patterns/abstract-factory
 
 
-## 2. Problème posé 
+## 2. Problème posé
+
+Le modèle Fabrique abstraite a été créé afin de pouvoir créer et utiliser facilement des variantes d'un objet, dérivé d'une interface.
+
+Lorsque qu'on a plusieurs objets similaires variants, cela facilite grandement la conception et l'utilisation de ceux-ci, permettant de ne pas avoir à recréer un élément complètement à chaque fois, et suivant un modèle précis de l'interface.
+
+Cela permet donc de ne pas se tromper dans la création de variables, quant à son utilisation qui, dans tous les cas, doit être la même.
+
+Cela permet également de ne pas avoir à réimplémenter à chaque fois un élément pour chaque utilisation différente d'une variante.
+
+Par exemple lors d'une implémentation d'une option, par exemple pour le style d'une interface, il faudrait sans cette option réimplémenter chaque utilisation à l'aide de "if" ou d'un "switch", alors qu'avec, il suffirait d'intégrer la bonne fabrique dans la variable de celle-ci pour créer un élément dans ce style automatiquement.
+
+Cela permet donc d'alléger le code et de le simplifier grandement, et permet de ne pas oublier à chaque ajout d'un nouvel objet.
+
 
 ## 3. Implémentation
 
