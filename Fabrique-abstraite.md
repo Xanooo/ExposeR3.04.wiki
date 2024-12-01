@@ -161,7 +161,7 @@ public class Application {
 }
 ```
 
-## 6. Limites alternatives
+## 6. Limites et alternatives
 
 Bien que ce modèle soit utile pour des systèmes avec des familles de produits interdépendants, plusieurs points négatifs peuvent émerger suivant l'utilisation.
 
