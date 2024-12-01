@@ -37,7 +37,7 @@ https://refactoring.guru/fr/design-patterns/abstract-factory
 
 ## 3. Implémentation
 
-Une fabrique abstraite est une interface, elle est donc indiquée comme telle dans le code par un "interface" là où se trouve normalement l'indication "class", comme suit :
+Une fabrique abstraite est une interface, elle est donc indiquée comme telle dans le code par un "interface" là où se trouve normalement l'indication "class", comme suit : 
 *interface FabriqueAbstraiteExemple {}*
 
 Les modèles des objets créés par les fabriques sont aussi des interfaces, ils sont donc indiqués de la même manière :
