@@ -66,6 +66,9 @@ Observer est une interface par conséquent elle doit être **implémentée par u
 
 ## 5. Exemple avec code
 
+Pour illustrer cette exemple avec du code, nous prendrons comme exemple un magasin qui veut envoyer un message à ses clients lors qu'il reçoivent un nouveau produit.
+
+La Classe Client :
 ```java
 import java.util.Observable;
 import java.util.Observer;
@@ -99,6 +102,7 @@ public class Client implements Observer {
 }
 ```
 
+La Classe Magasin :
 ```java
 import java.util.Observable;
 
@@ -131,12 +135,13 @@ public class Magasin extends Observable {
 }
 ```
 
+La Classe Main : 
 ```java
 public class Main {
     public static void main(String[] args) {
-        Client1 alexandra = new Client("Alexandra", true); // on crée un client
-        Client1 baptiste = new Client("Baptiste", true); // on crée un autre client
-        Magasin1 magasin = new Magasin(new Client[] { alexandra, baptiste }); // on crée un magasin avec les clients
+        Client alexandra = new Client("Alexandra", true); // on crée un client
+        Client baptiste = new Client("Baptiste", true); // on crée un autre client
+        Magasin magasin = new Magasin(new Client[] { alexandra, baptiste }); // on crée un magasin avec les clients
         magasin.notifierClients(); // on notifie les clients
         alexandra.setNotifie(false); // on met à jour la notification du premier client
         magasin.setClients(new Client[]{ alexandra, baptiste }); // on met à jour la liste des clients
@@ -145,6 +150,7 @@ public class Main {
 }
 ```
 
+L’exécution de la classe Main donne le résultat suivant :
 ```
 Le magasin a reçu un nouveau téléphone.
 Baptiste a été notifié(e) par le magasin.
@@ -152,6 +158,8 @@ Alexandra a été notifié(e) par le magasin.
 Le magasin a reçu un nouveau téléphone.
 Baptiste a été notifié(e) par le magasin.
 ```
+
+Entre deux notifications, Alexandra s'est désabonner des notification du magasin, ce qui fait qu'elle n'a pas été notifié par le magasin lors de la seconde notification.
 
 ## 6. Limites et alternatives aux Observables
 
@@ -161,6 +169,8 @@ Ils sont implémentés de cette manière :
 `import java.beans.PropertyChangeEvent`
 
 `import java.beans.PropertyChangeListener`
+
+Il existe aussi une autre alternative
 
 
 ***
