@@ -8,10 +8,10 @@
   - [1. Définition](#1-définition)
   - [2. Problème posé](#2-problème-posé)
   - [3. Implémentation](#3-implémentation)
-  - [4. Exemple avec code](#5-exemple-avec-code)
+  - [4. Exemple avec code](#4-exemple-avec-code)
     - [Schéma](#schéma)
     - [Implémentation](#implémentation)
-  - [5. Limites et alternatives](#6-limites-et-alternatives)
+  - [5. Limites et alternatives](#5-limites-et-alternatives)
 - [Sources](#sources)
 
 ***
