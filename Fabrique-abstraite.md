@@ -25,10 +25,11 @@ Un patron de conception est une **solution d’implémentation** permettant la r
 # Fabrique abstraite
 ## 1. Définition
 
-Fabrique abstraite est un patron de conception qui a pour but de créer différentes interfaces de définition, une pour chaque objet, desquels vont découler des classes appartenant à des familles particulières d'objets.
+Une fabrique abstraite est un patron de conception permettant la création de plusieurs classes similaires.
 
-Et où nous avons des "fabriques" découlant également d'une interface avec laquelle on définit la création des objets associés à une famille.
-On a donc plusieurs objets et plusieurs familles abstraites, avec des familles concrètes qui vont créer des objets concrets, tous les deux découlant de leurs versions abstraites.
+Ainsi, de l'interface de définition de la fabrique abstraite découlent plusieurs familles de variantes. Des fabriques concrètes implémentent l'interface de la fabrique abstraite pour s'adapter aux variations.
+
+Et pour chaque type d'objet, on définit des interfaces (ou classes abstraites) regroupant les caractéristiques similaires afin de s'en servir dans chaque famille pour créer les objets concrets.
 
 
 ## 2. Problème posé
